@@ -10,3 +10,4 @@ App für Home Assistant OS: ToDos schnell notieren, einsortieren und per Glücks
 4. **In Seitenleiste anzeigen** einschalten.
 
 Die eingebetteten Schriften Inter und DM Mono stehen unter der SIL Open Font License 1.1.
+Die Symbole stammen aus Material Design Icons von Pictogrammers (Apache License 2.0).

@@ -1,5 +1,5 @@
 name: ToDo
-version: "1.0.0"
+version: "2.0.0"
 slug: todo_gluecksrad
 description: ToDos mit Glücksrad, Fokus-Modus und Routinen, privat und gemeinsam
 arch:
@@ -14,3 +14,8 @@ panel_title: ToDo
 panel_admin: false
 # Für Home-Assistant-Backups kurz anhalten, damit die Datenbank vollständig gesichert wird
 backup: cold
+# Notausgang: einschalten und App neu starten, falls sich beide ausgesperrt haben
+options:
+  zugriff_zuruecksetzen: false
+schema:
+  zugriff_zuruecksetzen: bool
